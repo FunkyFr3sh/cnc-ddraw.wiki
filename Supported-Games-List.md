@@ -7,9 +7,7 @@
 
 **Download and install the game:**
 
-D2: https://www.blizzard.com/de-de/download/confirmation?platform=windows&locale=en_US&product=d2
-
-LOD: https://www.blizzard.com/de-de/download/confirmation?platform=windows&locale=en_US&product=d2lod
+Diablo II Classic: https://www.blizzard.com/en-us/download?platform=windows
 
 &nbsp;
 
