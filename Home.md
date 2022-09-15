@@ -13,7 +13,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 
 &nbsp;
 
-## **How to use cnc-ddraw with Diablo II 1.14b:**
+## **How to use cnc-ddraw with Diablo II 1.14b**
 
 **Download and install the game (Do NOT upgrade to 1.14d, do NOT connect to battle.net)**
 
