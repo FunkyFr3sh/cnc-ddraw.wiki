@@ -1,3 +1,6 @@
+Some games may require additional steps before they can be used with cnc-ddraw, on this page you'll find everything you need to know to set up problematic games
+
+
 | Title             | Support | Notes                                                                                       |
 |-------------------|---------|---------------------------------------------------------------------------------------------|
 | American Conquest | Partial | Steam: delete `mdraw.dll` and rename `ddraw.dll` from the archive to `mdraw.dll` when installing. Desyncs online, the menu animations are lacking, game speed doesn't seem to be capped. |
