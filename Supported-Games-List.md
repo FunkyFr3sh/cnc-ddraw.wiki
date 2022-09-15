@@ -11,9 +11,13 @@ D2: https://www.blizzard.com/de-de/download/confirmation?platform=windows&locale
 
 LOD: https://www.blizzard.com/de-de/download/confirmation?platform=windows&locale=en_US&product=d2lod
 
+&nbsp;
+
 **Download cnc-ddraw and extract it into your game folder:**
 
 cnc-ddraw: https://github.com/CnCNet/cnc-ddraw/releases/latest/download/cnc-ddraw.zip
+
+&nbsp;
 
 **Rename SmackW32.dll to SmackW32x.dll, download the proxy-dll.zip and extract the SmackW32.dll from the Diablo II folder into your game folder**
 
