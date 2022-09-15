@@ -13,7 +13,7 @@ LOD: https://www.blizzard.com/de-de/download/confirmation?platform=windows&local
 
 &nbsp;
 
-**Download cnc-ddraw and extract it into your game folder:**
+**Download cnc-ddraw.zip and extract it into your game folder:**
 
 cnc-ddraw: https://github.com/CnCNet/cnc-ddraw/releases/latest/download/cnc-ddraw.zip
 
