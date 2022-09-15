@@ -2,7 +2,12 @@
 |-------------------|---------|---------------------------------------------------------------------------------------------|
 | American Conquest | Partial | Steam: delete `mdraw.dll` and rename `ddraw.dll` from the archive to `mdraw.dll` when installing. Desyncs online, the menu animations are lacking, game speed doesn't seem to be capped. |
 | Total Annihilation | Full | To make cnc-ddraw working with the Unofficial Beta Patch v3.9.02 (and mods) you must rename ddraw.dll to pdraw.dll |
+| Settlers 3 | Full | You must rename ddraw.dll to dinput.dll |
+| Outlive | Full | You must rename ddraw.dll to dinput.dll |
+| Chaos Gate | Full | Download https://github.com/CnCNet/cnc-ddraw/releases/latest/download/proxy-dlls.zip and follow instructions |
 | Diablo II | Full | Read Instructions below |
+
+&nbsp;
 
 ## **How to use cnc-ddraw with Diablo II 1.14b:**
 
