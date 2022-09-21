@@ -27,7 +27,7 @@ cnc-ddraw: https://github.com/CnCNet/cnc-ddraw/releases/latest/download/cnc-ddra
 
 &nbsp;
 
-**Rename SmackW32.dll to SmackW32x.dll, download the proxy-dll.zip and extract the SmackW32.dll from the Diablo II folder into your game folder**
+**Rename SmackW32.dll to SmackW32x.dll, download the proxy-dll.zip and extract the SmackW32.dll from the .zip into your game folder**
 
 proxy-dlls: https://github.com/CnCNet/cnc-ddraw/releases/latest/download/proxy-dlls.zip
 
