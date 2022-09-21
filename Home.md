@@ -2,7 +2,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 
 &nbsp;
 
-| Title                    | Support | Notes                                                                                       |
+| Title                          | Support | Notes                                                                                       |
 |--------------------------|---------|---------------------------------------------------------------------------------------------|
 | American Conquest        | Full | Steam/GOG: Download [proxy-dlls.zip](https://github.com/CnCNet/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions     |
 | Total Annihilation        | Full | To make cnc-ddraw working with the Unofficial Beta Patch v3.9.02 (and mods) you must rename ddraw.dll to pdraw.dll |
