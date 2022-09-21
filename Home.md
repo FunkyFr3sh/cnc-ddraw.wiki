@@ -4,7 +4,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 
 | Title             | Support | Notes                                                                                       |
 |-------------------|---------|---------------------------------------------------------------------------------------------|
-| American Conquest | Partial | Steam: delete `mdraw.dll` and rename `ddraw.dll` from the archive to `mdraw.dll` when installing. Desyncs online, the menu animations are lacking, game speed doesn't seem to be capped. |
+| American Conquest | Full | Steam/GOG: Download https://github.com/CnCNet/cnc-ddraw/releases/latest/download/proxy-dlls.zip and follow instructions |
 | Total Annihilation | Full | To make cnc-ddraw working with the Unofficial Beta Patch v3.9.02 (and mods) you must rename ddraw.dll to pdraw.dll |
 | Settlers 3 | Full | You must rename ddraw.dll to dinput.dll |
 | Outlive | Full | You must rename ddraw.dll to dinput.dll |
