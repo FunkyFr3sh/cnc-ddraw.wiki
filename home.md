@@ -4,7 +4,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 
 | Title              | Notes                                                                                       |
 |--------------------|------------------------------------------------------------------------------------------------------|
-| American Conquest  | Steam/GOG: Download [proxy-dlls.zip](https://github.com/CnCNet/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions - **if you have a file named DPLAYX.DLL in your game folder -> remove it**     |
+| American Conquest / Cossacks  | Steam/GOG: Download [proxy-dlls.zip](https://github.com/CnCNet/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions - **if you have a file named DPLAYX.DLL in your game folder -> remove it**     |
 | Total Annihilation | To make cnc-ddraw working with the Unofficial Beta Patch v3.9.02 (and mods) you must rename ddraw.dll to pdraw.dll |
 | Settlers 3         | You must rename ddraw.dll to dinput.dll |
 | Outlive            | You must rename ddraw.dll to dinput.dll |
