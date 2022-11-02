@@ -6,6 +6,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 |--------------------|------------------------------------------------------------------------------------------------------|
 | American Conquest / Cossacks  | Steam/GOG: Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions     |
 | Jagged Alliance 2 1.13 | There are many custom builds with custom named executables around, make sure your game executable is named "ja2.exe" or otherwise cnc-ddraw doesn't apply the ja2 preset |
+| Baldur's Gate 2 | 'Use 3D Acceleration' must be -disabled- and 'Full Screen' must be -enabled- in BGConfig.exe |
 | Total Annihilation | To make cnc-ddraw working with the Unofficial Beta Patch v3.9.02 (and mods) you must rename ddraw.dll to pdraw.dll |
 | Settlers 3         | You must rename ddraw.dll to dinput.dll |
 | Outlive            | You must rename ddraw.dll to dinput.dll |
