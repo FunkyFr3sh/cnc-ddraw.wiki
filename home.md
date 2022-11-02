@@ -1,6 +1,6 @@
 Some games may require additional steps before they can be used with cnc-ddraw, on this page you'll find everything you need to know to set up problematic games.
 
-**IMPORTANT:** Windowed mode must be disabled in the game's settings, you must enable windowed mode via 'cnc-ddraw config.exe' instead!
+**IMPORTANT:** Windowed mode must be disabled in the game's settings, you can enable windowed mode via 'cnc-ddraw config.exe' instead!
 
 &nbsp;
 
