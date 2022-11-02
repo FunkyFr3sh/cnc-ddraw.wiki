@@ -11,6 +11,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 | Blade and Sword (Chinese: 刀剑封魔录) | Must set '3dFunc=0' in 'DisplayCapability.INI' |
 | Chaos Gate         | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
 | Diablo II          | Read Instructions below |
+| Divine Divinity | Must set 'New rendering system' to 'Software' in the configuration program |
 | Jagged Alliance 2 1.13 | There are many custom builds with custom named executables around, make sure your game executable is named "ja2.exe" or otherwise cnc-ddraw doesn't apply the ja2 preset |
 | Outlive            | You must rename ddraw.dll to dinput.dll |
 | Settlers 3         | You must rename ddraw.dll to dinput.dll |
