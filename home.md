@@ -10,6 +10,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 | Baldur's Gate 2 | 'Use 3D Acceleration' must be -disabled- and 'Full Screen' must be -enabled- in BGConfig.exe |
 | Blade and Sword (Chinese: 刀剑封魔录) | Must set '3dFunc=0' in 'DisplayCapability.INI' |
 | Chaos Gate         | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
+| Diablo and Hellfire | GOG "Please insert CD.." bug: Please follow the instructions here https://github.com/FunkyFr3sh/cnc-ddraw/issues/214 |
 | Diablo II          | Read Instructions below |
 | Divine Divinity | Must set 'New rendering system' to 'Software' in the configuration program |
 | Dungeon Keeper 2 | Must run the game via 'DKII.exe' and enable Windows XP SP3 compatibility mode |
