@@ -9,6 +9,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 | American Conquest / Cossacks  | Steam/GOG: Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions     |
 | Baldur's Gate 2 | 'Use 3D Acceleration' must be -disabled- and 'Full Screen' must be -enabled- in BGConfig.exe |
 | Blade and Sword (Chinese: 刀剑封魔录) | Must set '3dFunc=0' in 'DisplayCapability.INI' |
+| Corsairs Gold | Steam/GOG: You must rename ddraw.dll to adraw.dll |
 | Chaos Gate         | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
 | Diablo and Hellfire | GOG "Please insert CD.." bug: Please follow the instructions here: https://github.com/FunkyFr3sh/cnc-ddraw/issues/214 |
 | Diablo II          | Read Instructions below |
