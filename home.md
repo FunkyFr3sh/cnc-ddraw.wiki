@@ -16,6 +16,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 | Divine Divinity | Must set 'New rendering system' to 'Software' in the configuration program |
 | Dungeon Keeper 2 | Must run the game via 'DKII.exe' and enable Windows XP SP3 compatibility mode |
 | Hooligans: Storm over Europe | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
+| Icewind Dale 2 | 'Full Screen' must be -enabled- in Config.exe. To be able to use custom resolutions in the widescreen patch you may need to modify ddraw.ini, search for "Icewind Dale 2" and set your chosen res (e.g. "custom_width=1070" and "custom_height=602")  |
 | Jagged Alliance 2 1.13 | There are many custom builds with custom named executables around, make sure your game executable is named "ja2.exe" or otherwise cnc-ddraw doesn't apply the ja2 preset |
 | Outlive            | You must rename ddraw.dll to dinput.dll |
 | Settlers 3         | You must rename ddraw.dll to dinput.dll |
