@@ -10,13 +10,13 @@
 
 .
 
-## 2. Change system locale
+## 2. [Administrative] "Change system locale..."
 
 ![image](https://github.com/FunkyFr3sh/cnc-ddraw/assets/8355237/5a675923-1cb4-487e-a318-dc213e5ca0d5)
 
 .
 
-## 3. Make sure the setting is disabled
+## 3. Make sure "Beta: Use Unicode UTF-8..." is disabled
 
 ![image](https://github.com/FunkyFr3sh/cnc-ddraw/assets/8355237/13ff1a40-96af-420d-a918-6045f11dd8f3)
 
@@ -28,18 +28,18 @@
 
 .
 
-## 1. Browse to your game folder, right click your game executables and select Properties
+## 1. Browse to your game folder, right click your game executables and select "Properties"
 
 ![image](https://github.com/FunkyFr3sh/cnc-ddraw/assets/8355237/b421e7dd-61af-46e4-bd5b-fcc78dfd4aa8)
 
 .
 
-## 2. Change high DPI settings
+## 2. [Compatibility] "Change high DPI settings"
 
 ![image](https://github.com/FunkyFr3sh/cnc-ddraw/assets/8355237/9ece5a50-1217-4671-b07f-14bebdf1233d)
 
 .
 
-## 3. High DPI scaling override = system
+## 3. "High DPI scaling override" = "System"
 
 ![image](https://github.com/FunkyFr3sh/cnc-ddraw/assets/8355237/aeced8b8-de29-4867-8ff0-fb6194f3d67c)
