@@ -6,6 +6,8 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 
 | Title              | Notes                                                                                       |
 |--------------------|------------------------------------------------------------------------------------------------------|
+| Atrox  | Download UPX <https://github.com/upx/upx/releases>, place Atrox.exe into the same folder as upx.exe and run
+[unpack-atrox.cmd](https://github.com/FunkyFr3sh/cnc-ddraw/files/13053085/unpack-atrox.zip) |
 | American Conquest / Cossacks  | Steam/GOG: Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions     |
 | Baldur's Gate 2 | 'Use 3D Acceleration' must be -disabled- and 'Full Screen' must be -enabled- in BGConfig.exe |
 | Blade and Sword (Chinese: 刀剑封魔录) | Must set '3dFunc=0' in 'DisplayCapability.INI' |
