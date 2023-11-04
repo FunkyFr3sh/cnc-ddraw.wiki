@@ -40,7 +40,7 @@ cnc-ddraw: https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/cnc-
 
 &nbsp;
 
-**Rename SmackW32.dll to SmackW32x.dll, download the proxy-dll.zip and extract the SmackW32.dll from the .zip into your game folder**
+**Download the proxy-dll.zip and extract the winmm.dll from the .zip into your game folder**
 
 proxy-dlls: https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip
 
