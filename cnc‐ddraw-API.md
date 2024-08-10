@@ -40,7 +40,7 @@ Pointer to DIB bit values of the fake primary surface (Currently only used for W
 
 &nbsp;
 
-## Toggle Windowed
+## Toggle Fullscreen
 
 `#define WM_TOGGLE_FULLSCREEN WM_APP+117`
 
