@@ -51,7 +51,7 @@ proxy-dlls: https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/pro
 
 ## How to use cnc-ddraw with Cossacks and American Conquest
 
-**Cossacks: Back To War (Steam Only)**
+**Cossacks: Back To War (Steam Only, for GOG/CD version of Back To War see instructions below)**
 
 1. Extract cnc-ddraw.zip into your game folder - https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/cnc-ddraw.zip
 2. Extract the [dplayx.zip](https://github.com/user-attachments/files/16568796/dplayx.zip) into your game folder
