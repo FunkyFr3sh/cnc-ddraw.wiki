@@ -46,7 +46,11 @@ If enabled, cnc-ddraw will not `_exit(0)` on `SC_CLOSE` (Same as `game_handles_c
 
 `void* pvBmpBits`
 
-Pointer to DIB bit values of the fake primary surface (Currently only used for Warcraft II screen recorder)
+Pointer to DIB bit values of the fake primary surface 
+
+&nbsp;
+
+Currently used for Warcraft II screen recorder "WarVideo"
 
 &nbsp;
 
