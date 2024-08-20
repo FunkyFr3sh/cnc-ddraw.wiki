@@ -20,7 +20,9 @@ Same as GetProcAddress @ Kernel32.dll but allows to bypass all cnc-ddraw hooks t
 
 `void DDEnableZoom()`
 
-DDEnableZoom must be called before each SetDisplayMode call to allow zooming (Change application resolution without altering the window size)
+Change application resolution without altering the window size. 
+
+Note: DDEnableZoom must be called before each SetDisplayMode call.
 
 &nbsp;
 
