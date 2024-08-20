@@ -6,6 +6,8 @@ Returns TRUE if the application is currently running in windowed mode
 
 Note: Borderless counts as fullscreen
 
+&nbsp;
+
 Currently used in [EV Nova CE](https://github.com/andrews05/EV-Nova-CE/blob/master/src/windowed-toggle.c) and [Icewind Dale 2 EE](https://github.com/RedChimera/IWD2EE/)
 
 &nbsp;
@@ -25,6 +27,8 @@ Same as GetProcAddress @ Kernel32.dll but allows to bypass all cnc-ddraw hooks t
 Change application resolution without altering the window size. 
 
 Note: DDEnableZoom must be called before each SetDisplayMode call.
+
+&nbsp;
 
 Currently used in [Age of Empires II: The Conquerors Widescreen patch](https://www.moddb.com/games/age-of-empires-2-the-conquerors/downloads/aoe2-patch-wide-screen-1010c2020a20b-20c)
 
@@ -59,6 +63,8 @@ Pointer to DIB bit values of the fake primary surface (Currently only used for W
 `PostMessageA(hwnd, WM_TOGGLE_FULLSCREEN, CNC_DDRAW_SET_WINDOWED, 0);`
 
 Switch between windowed and fullscreen modes (Similar to Alt+Enter)
+
+&nbsp;
 
 Currently used in [EV Nova CE](https://github.com/andrews05/EV-Nova-CE/blob/master/src/windowed-toggle.c)
 
