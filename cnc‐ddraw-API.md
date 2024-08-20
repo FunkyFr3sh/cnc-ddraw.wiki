@@ -30,7 +30,7 @@ Note: DDEnableZoom must be called before each SetDisplayMode call.
 
 &nbsp;
 
-Currently used in [Age of Empires II: The Conquerors Widescreen patch](https://www.moddb.com/games/age-of-empires-2-the-conquerors/downloads/aoe2-patch-wide-screen-1010c2020a20b-20c)
+Currently used in [Age of Empires II Widescreen patch](https://www.moddb.com/games/age-of-empires-2-the-conquerors/downloads/aoe2-patch-wide-screen-1010c2020a20b-20c)
 
 &nbsp;
 
