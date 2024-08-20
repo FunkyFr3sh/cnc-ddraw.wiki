@@ -8,7 +8,7 @@ Note: Borderless counts as fullscreen
 
 &nbsp;
 
-Currently used in [EV Nova CE](https://github.com/andrews05/EV-Nova-CE/blob/master/src/windowed-toggle.c) and [Icewind Dale 2 EE](https://github.com/RedChimera/IWD2EE/)
+Currently used in [EV Nova CE](https://github.com/andrews05/EV-Nova-CE/blob/master/src/windowed-toggle.c) and [Icewind Dale 2 EE](https://github.com/RedChimera/IWD2EE/commit/060dfce92207264c7455203cc2ed6d98ce62ebcd)
 
 &nbsp;
 
