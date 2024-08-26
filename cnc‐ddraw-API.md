@@ -20,6 +20,10 @@ Same as GetProcAddress @ Kernel32.dll but allows to bypass all cnc-ddraw hooks t
 
 &nbsp;
 
+Currently used in [Warcraft II HardwareCursor plugin](https://github.com/FunkyFr3sh/Warcraft-II-Plugins/blob/main/HardwareCursor/w2p.c) and Dune2000 1.06p patch
+
+&nbsp;
+
 ## DDEnableZoom
 
 `void DDEnableZoom()`
