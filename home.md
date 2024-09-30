@@ -41,21 +41,3 @@ Need help and don't have a github account? Ask your questions on [Discord](https
 | Total Annihilation | To make cnc-ddraw working with the Unofficial Beta Patch v3.9.02 (and mods) you must rename ddraw.dll to pdraw.dll |
 
 &nbsp;
-
-## **How to use cnc-ddraw with Diablo II 1.14b**
-
-**Download and install the game (Do NOT upgrade to 1.14d, do NOT connect to battle.net)**
-
-Diablo II Classic: https://www.blizzard.com/en-us/download?platform=windows
-
-&nbsp;
-
-**Download cnc-ddraw.zip and extract it into your game folder**
-
-cnc-ddraw: https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/cnc-ddraw.zip
-
-&nbsp;
-
-**Download the proxy-dlls.zip and extract the winmm.dll from the .zip into your game folder**
-
-proxy-dlls: https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip
