@@ -26,7 +26,7 @@ Need help and don't have a github account? Ask your questions on [Discord](https
 | Constructor | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
 | Chaos Gate         | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
 | Diablo and Hellfire | GOG "Please insert CD.." bug: Please follow the instructions here: https://github.com/FunkyFr3sh/cnc-ddraw/issues/214 |
-| Diablo II          | [Read instructions below](https://github.com/FunkyFr3sh/cnc-ddraw/wiki#how-to-use-cnc-ddraw-with-diablo-ii-114b) |
+| Diablo II          | [Follow the instructions here](https://github.com/FunkyFr3sh/cnc-ddraw/wiki/How-to-use-cnc%E2%80%90ddraw-with-Diablo-II-1.14b) |
 | Divine Divinity | Must set 'New rendering system' to 'Software' in the configuration program |
 | Dungeon Keeper 2 | Must run the game via 'DKII.exe' and enable Windows XP SP3 compatibility mode |
 | Hooligans: Storm over Europe | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
