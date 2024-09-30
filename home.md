@@ -1,5 +1,7 @@
 Some games may require additional steps before they can be used with cnc-ddraw, on this page you'll find everything you need to know to set up problematic games.
 
+&nbsp;
+
 **Important**
 
 - **The game must be set to fullscreen**. To enable windowed mode, use `cnc-ddraw config.exe` instead
