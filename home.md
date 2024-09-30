@@ -1,6 +1,16 @@
 Some games may require additional steps before they can be used with cnc-ddraw, on this page you'll find everything you need to know to set up problematic games.
 
-**IMPORTANT:** Windowed mode must be disabled in the game's settings, you can enable windowed mode via 'cnc-ddraw config.exe' instead!
+**Important**
+
+- **The game must be set to fullscreen**. To enable windowed mode, use `cnc-ddraw config.exe` instead
+- If the game does not work properly, check **Compatibility settings** in `cnc-ddraw config.exe`
+- **cnc-ddraw does not support Direct3D games**, the game must have a **DirectDraw (Software)** renderer
+- Some games require additional steps before they can be used with cnc-ddraw, check the [wiki](https://github.com/FunkyFr3sh/cnc-ddraw/wiki) for details
+- **If the game doesn't start at all or it's crashing**, [then please generate a debug log file and upload it.](https://github.com/FunkyFr3sh/cnc-ddraw/issues/44)  
+
+&nbsp;
+
+Need help and don't have a github account? Ask your questions on [Discord](https://discord.gg/afWXJNDDF5) (No registration required)
 
 &nbsp;
 
