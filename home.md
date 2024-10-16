@@ -18,6 +18,7 @@ Need help and don't have a github account? Ask your questions on [Discord](https
 | Title              | Notes                                                                                       |
 |--------------------|------------------------------------------------------------------------------------------------------|
 | Atrox  | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
+| Age Of Wonders | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/download/experimental/proxy-dlls.zip) and get the Universal proxy |
 | Balls of Steel v1.2 | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/download/experimental/proxy-dlls.zip) and get the Universal proxy - Note: Not supported with v6.9, you must use the experimental release |
 | Baldur's Gate 2 | 'Use 3D Acceleration' must be -disabled- and 'Full Screen' must be -enabled- in BGConfig.exe |
 | Blade and Sword (Chinese: 刀剑封魔录) | Must set '3dFunc=0' in 'DisplayCapability.INI' |
