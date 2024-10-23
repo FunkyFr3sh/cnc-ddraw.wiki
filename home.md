@@ -29,6 +29,7 @@ Need help and don't have a github account? Ask your questions on [Discord](https
 | Diablo II | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/download/experimental/proxy-dlls.zip) and follow instructions |
 | Divine Divinity | Must set 'New rendering system' to 'Software' in the configuration program |
 | Dungeon Keeper 2 | Must run the game via 'DKII.exe' and enable Windows XP SP3 compatibility mode |
+| Final Liberation: Warhammer Epic 40000 | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/download/experimental/proxy-dlls.zip) and follow instructions |
 | Hooligans: Storm over Europe | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
 | Icewind Dale 2 | 'Full Screen' must be -enabled- in Config.exe.  |
 | Jagged Alliance 2 1.13 | There are many custom builds with custom named executables around, make sure your game executable is named "ja2.exe" or otherwise cnc-ddraw doesn't apply the ja2 preset |
