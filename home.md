@@ -41,6 +41,6 @@ Need help and don't have a github account? Ask your questions on [Discord](https
 | Sudden Strike 2         | To fix Alt+Tab, download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and get the Universal proxy |
 | Tzar: The Burden of the Crown | Must set 'DIRECTXDEVICE=0' in 'Tzar.ini' |
 | Total Annihilation | To make cnc-ddraw working with the Unofficial Beta Patch v3.9.02 (and mods) you must rename ddraw.dll to pdraw.dll |
-| Worms Armageddon | You must set Graphics to "DirectDraw (32-bit)" and "Use hardware cursors" must be -disabled- |
+| Worms Armageddon | You must set Graphics to "DirectDraw (32-bit)" and "Use hardware cursors" must be -disabled- in the in-game settings menu |
 
 &nbsp;
