@@ -26,8 +26,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 | Diablo II | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
 | Divine Divinity | Must set 'New rendering system' to 'Software' in the configuration program |
 | Dungeon Keeper 2 | Must run the game via 'DKII.exe' and enable Windows XP SP3 compatibility mode |
-| Emperor - Rise of the Middle Kingdom (GOG Version) | Download 
-[disable_emperor_compat.zip](https://github.com/user-attachments/files/18250233/disable_emperor_compat.zip) and then run EmperorExeWinCompatShim_Disable.reg |
+| Emperor - Rise of the Middle Kingdom (GOG Version) | Download [disable_emperor_compat.zip](https://github.com/user-attachments/files/18250233/disable_emperor_compat.zip) and then run EmperorExeWinCompatShim_Disable.reg |
 | Final Liberation: Warhammer Epic 40000 (GOG) | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and follow instructions |
 | Hooligans: Storm over Europe | Download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and get the Universal proxy |
 | Icewind Dale 2 | 'Full Screen' must be -enabled- in Config.exe.  |
