@@ -38,6 +38,7 @@ Some games may require additional steps before they can be used with cnc-ddraw, 
 | Settlers 3         | You must rename ddraw.dll to dinput.dll |
 | SimTunes | 'UseDirectDraw=TRUE' must be set in 'SIMTUNES.INI' - You can find the file here '%LOCALAPPDATA%\VirtualStore\Windows\SIMTUNES.INI' or here 'C:\Windows\SIMTUNES.INI' |
 | Sudden Strike 2         | To fix Alt+Tab, download [proxy-dlls.zip](https://github.com/FunkyFr3sh/cnc-ddraw/releases/latest/download/proxy-dlls.zip) and get the Universal proxy |
+| Shadow Watch | Must enable Windows XP SP2 compatibility mode |
 | Tzar: The Burden of the Crown | Must set 'DIRECTXDEVICE=0' in 'Tzar.ini' |
 | Total Annihilation | To make cnc-ddraw working with the Unofficial Beta Patch v3.9.02 (and mods) you must rename ddraw.dll to pdraw.dll |
 | Worms Armageddon | You must set Graphics to "DirectDraw (32-bit)" and "Use hardware cursors" must be -disabled- in the in-game settings menu |
